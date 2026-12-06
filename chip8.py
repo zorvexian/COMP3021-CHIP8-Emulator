@@ -275,6 +275,7 @@ class CHIP8:
         if self.waiting_register is not None:
             self.V[self.waiting_register] = key
             self.waiting_register = None
+            self.PC+=2
 
     def key_up(self, key: int):
         self.set_key(key, False)
