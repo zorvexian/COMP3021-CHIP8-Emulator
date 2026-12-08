@@ -1,0 +1,20 @@
+{
+  "frames": 7200,
+  "ic": 79200,
+  "arithmetic": 7520,
+  "data": 2179,
+  "control": 69501,
+  "cycles": 155439,
+  "cpi": 1.9626136363636364,
+  "cpu_time_s": 0.155439,
+  "taken_jumps": 65128,
+  "taken_skips": 2478,
+  "calls": 119,
+  "returns": 119,
+  "stalls": 6088,
+  "pipeline_lost": 135212,
+  "pipeline_cycles": 220500,
+  "pipeline_cpi": 2.784090909090909,
+  "pipeline_cpu_time_s": 0.2205,
+  "trace_length": 162007
+}
